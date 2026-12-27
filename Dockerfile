@@ -3,7 +3,7 @@ FROM public.ecr.aws/docker/library/node:23
 
 WORKDIR /app
 
-# Update the below line, so that it uses the https url to your git repo on github
-RUN git clone https://github.com/pobengtsson/bth012-a1-part-a.git .
+# Build the version published in the assignment repository.
+RUN git clone https://github.com/lym3188312338/bth012-assignment1.git .
 
 ENTRYPOINT ["node", "src/index.js"]
