@@ -1,8 +1,8 @@
 {
-  "name": "bth012-a1-part-a",
+  "name": "bth012-assignment1",
   "version": "1.0.0",
-  "description": "The project template to use for BTH012 Assignment 1 part A",
-  "main": "index.js",
+  "description": "Command Line Shopping Cart for BTH012 Assignment 1",
+  "main": "src/index.js",
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pobengtsson/bth012-a1-part-a.git"
+    "url": "git+https://github.com/lym3188312338/bth012-assignment1.git"
   },
   "keywords": [
     "bth012"
@@ -19,9 +19,9 @@
   "author": "Per-Olof Bengtsson",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/pobengtsson/bth012-a1-part-a/issues"
+    "url": "https://github.com/lym3188312338/bth012-assignment1/issues"
   },
-  "homepage": "https://github.com/pobengtsson/bth012-a1-part-a#readme",
+  "homepage": "https://github.com/lym3188312338/bth012-assignment1#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/eslint-plugin": "^1.6.26",
